@@ -1,0 +1,22 @@
+Region: us-east-2
+VPC: vpc-05fc5dd92999c7ab4
+SG app: sg-0cc793227ccfd6a7c
+SG db: sg-0e0df7ffc934b6762
+Prefix list CloudFront: pl-b6a144df
+Key pair: labloan-key  (archivo local: C:\Users\emiro\.ssh\labloan-key.pem)
+RDS instancia: labloan-db  (labloan-db.cz826mcoat1s.us-east-2.rds.amazonaws.com)
+RDS subnet group: labloan-subnets
+RDS parameter group: labloan-pg (rds.force_ssl=1)
+Archivo de secretos local: C:\Users\emiro\.ssh\labloan-secrets.txt
+DynamoDB tabla: equipment_events (SSE KMS administrada por AWS)
+IAM rol: labloan-ec2-role (solo dynamodb:PutItem y dynamodb:Query)
+IAM instance profile: labloan-ec2-profile
+EC2 instancia: i-0fb7e49a44038c494 (t3.micro, AL2023, IMDSv2, disco cifrado)
+EC2 DNS publico: ec2-13-184-153-146.us-east-2.compute.amazonaws.com
+EC2 IP publica: 13.184.153.146
+S3 bucket estatico: labloan-static-597289950088-us-east-2 (privado, BPA activo, SSE-S3, solo TLS)
+CloudFront OAC: E8108IRJLY98F
+CloudFront distribucion:  ()
+URL publica: https://
+
+Support case (CloudFront account verification): 179614886200890 - abierto 2026-12-01

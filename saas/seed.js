@@ -1,8 +1,7 @@
 require('dotenv').config();
-const { Pool } = require('pg');
 const bcrypt = require('bcryptjs');
 
-const pool = new Pool({ connectionString: process.env.DATABASE_URL });
+const pool = require('./src/db');
 const PASSWORD = process.env.SEED_PASSWORD;
 if (!PASSWORD) { console.error('Falta SEED_PASSWORD en .env'); process.exit(1); }
 
@@ -36,3 +35,4 @@ const users = [
   console.log('Seed listo: 2 organizaciones, 6 usuarios');
   await pool.end();
 })().catch(e => { console.error(e); process.exit(1); });
+

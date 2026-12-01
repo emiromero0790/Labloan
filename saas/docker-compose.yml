@@ -1,0 +1,19 @@
+services:
+  db:
+    image: postgres:17
+    environment:
+      POSTGRES_DB: labloan
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: dev_admin_pw
+    ports:
+      - "127.0.0.1:15432:5432"
+    volumes:
+      - ./db/init:/docker-entrypoint-initdb.d
+      - pgdata:/var/lib/postgresql/data
+  dynamodb:
+    image: amazon/dynamodb-local
+    command: -jar DynamoDBLocal.jar -inMemory -sharedDb
+    ports:
+      - "127.0.0.1:18000:8000"
+volumes:
+  pgdata:

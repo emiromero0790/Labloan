@@ -20,3 +20,11 @@ CloudFront distribucion:  ()
 URL publica: https://
 
 Support case (CloudFront account verification): 179614886200890 - abierto 2026-12-01
+
+--- Actividad B (Elastic Beanstalk) ---
+App: labloan-paas | Env: labloan-paas-env (e-kfmbbffd7t) | Node.js 26 AL2023 | single instance t3.micro
+CNAME: labloan-paas-env.eba-bv5aikns.us-east-2.elasticbeanstalk.com | EIP: 3.128.57.69
+SG: awseb-e-kfmbbffd7t-stack-AWSEBSecurityGroup-55szs2JVe0K9
+Bucket S3 de versiones: elasticbeanstalk-us-east-2-597289950088
+Version v1: app-261201_121548331079 (creacion del entorno: 131 s)
+Tambien creados por EB: stack CloudFormation, Auto Scaling group, alarmas CloudWatch, roles aws-elasticbeanstalk-service-role / aws-elasticbeanstalk-ec2-role

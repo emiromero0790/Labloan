@@ -18,7 +18,7 @@ function page(error, ok) {
   const rows = messages.slice(-10).map(m => `<li>${esc(m.nombre)} (${esc(m.correo)}): ${esc(m.mensaje)}</li>`).join('');
   return `<!doctype html><html lang="es"><head><meta charset="utf-8"><title>LabLoan PaaS</title></head>
 <body style="font-family:sans-serif;max-width:600px;margin:2rem auto">
-<h1>LabLoan - Buzon de solicitudes</h1>
+<h1 style="color:#0a6">LabLoan - Buzon de solicitudes (NUEVA VERSION)</h1>
 <p><strong>Version de la app: ${esc(VERSION)}</strong></p>
 ${error ? `<p style="color:#b00">${esc(error)}</p>` : ''}${ok ? '<p style="color:#070">Solicitud recibida.</p>' : ''}
 <form method="post" action="/solicitud">

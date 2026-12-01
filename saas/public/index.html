@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LabLoan</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>LabLoan</h1>
+    <div id="who" hidden><span id="whoText"></span> <button id="logout">Salir</button></div>
+  </header>
+  <main>
+    <div id="msg" role="status"></div>
+
+    <section id="loginView">
+      <form id="loginForm">
+        <h2>Iniciar sesion</h2>
+        <label>Correo <input id="email" type="email" required autocomplete="username"></label>
+        <label>Contrasena <input id="password" type="password" required autocomplete="current-password"></label>
+        <button type="submit">Entrar</button>
+      </form>
+    </section>
+
+    <section id="appView" hidden>
+      <h2>Equipos</h2>
+      <form id="eqForm" class="inline" hidden>
+        <input id="eqName" placeholder="Nombre" required maxlength="100">
+        <input id="eqSerial" placeholder="Serial" required maxlength="50">
+        <button type="submit">Agregar equipo</button>
+      </form>
+      <table id="eqTable">
+        <thead><tr><th>Equipo</th><th>Serial</th><th>Estado</th><th>Acciones</th></tr></thead>
+        <tbody></tbody>
+      </table>
+
+      <h2>Prestamos</h2>
+      <table id="loanTable">
+        <thead><tr><th>Equipo</th><th>Prestado a</th><th>Fecha</th><th>Devuelto</th><th>Acciones</th></tr></thead>
+        <tbody></tbody>
+      </table>
+
+      <section id="membersView" hidden>
+        <h2>Miembros de mi organizacion</h2>
+        <table id="memTable">
+          <thead><tr><th>Correo</th><th>Rol</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </section>
+
+      <section id="histView" hidden>
+        <h2>Historial de <span id="histName"></span></h2>
+        <ul id="histList"></ul>
+      </section>
+    </section>
+  </main>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -28,3 +28,9 @@ SG: awseb-e-kfmbbffd7t-stack-AWSEBSecurityGroup-55szs2JVe0K9
 Bucket S3 de versiones: elasticbeanstalk-us-east-2-597289950088
 Version v1: app-261201_121548331079 (creacion del entorno: 131 s)
 Tambien creados por EB: stack CloudFormation, Auto Scaling group, alarmas CloudWatch, roles aws-elasticbeanstalk-service-role / aws-elasticbeanstalk-ec2-role
+
+P11: snapshot manual labloan-p11-snap (cifrado, 184 s); instancia temporal labloan-db-restore (BORRAR tras la prueba)
+
+CloudFront: distribucion E2AAIIU6GEB1Z6 | dominio d20p9txt7p3c7x.cloudfront.net | bucket labloan-static-597289950088-us-east-2 | OAC E8108IRJLY98F | creada 2026-12-03 (tras verificacion de cuenta, caso 179614886200890)
+
+P11: labloan-db-restore BORRADA 2026-12-03 (el snapshot labloan-p11-snap se conserva hasta la limpieza final)

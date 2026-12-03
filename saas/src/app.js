@@ -12,6 +12,7 @@ const { membersRouter } = require('./members');
 const { loansRouter } = require('./loans');
 
 const app = express();
+app.use(require('./originGuard'));
 app.set('trust proxy', 1);
 app.use(helmet());
 app.use(express.json({ limit: '10kb' }));
